@@ -500,6 +500,35 @@
       border-bottom: 1px solid var(--accent);
     }
 
+    /* Credly Badges */
+
+    .credly-badge-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 15px 0 5px;
+      min-height: 270px;
+      overflow: hidden;
+    }
+
+    .credly-badge-container iframe {
+      max-width: 100%;
+      border: none;
+    }
+
+    .credly-verify {
+      display: inline-block;
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-top: 10px;
+      border-bottom: 1px solid var(--accent);
+    }
+
+    .credly-verify:hover {
+      color: var(--accent);
+    }
+
     /* Education */
 
     .education-card {
@@ -881,10 +910,10 @@
                 maintaining accuracy and confidentiality.
               </li>
               <li>
-                Participated in the Monthly Survey of Industrial Production (MSIP), 
-                supporting data collection activities
-                over 20 days across 55 industries as part of a
-                10-member team, contributing to a 98% response rate.
+                Participated in the Monthly Survey of Industrial Production (MSIP),
+                supporting data collection activities over 20 days
+                across 55 industries as part of a 10-member team,
+                contributing to a 98% response rate.
               </li>
             </ul>
           </article>
@@ -1097,6 +1126,7 @@
 
         <div class="credentials-grid">
 
+          <!-- (ISC)² Credly Badge -->
           <article class="credential-card">
             <div class="credential-source">(ISC)²</div>
             <h3>Certified in Cybersecurity (CC)</h3>
@@ -1104,9 +1134,26 @@
               Foundational knowledge in information security,
               security principles, access controls and incident response.
             </p>
+
+            <div class="credly-badge-container">
+              <div
+                data-iframe-width="150"
+                data-iframe-height="270"
+                data-share-badge-id="f523ff37-d75a-4eda-b3d9-aff2ab7c4e12"
+                data-share-badge-host="https://www.credly.com">
+              </div>
+            </div>
+
             <span class="credential-status">Completed</span>
+            <br>
+            <a class="credly-verify"
+              href="https://www.credly.com/badges/f523ff37-d75a-4eda-b3d9-aff2ab7c4e12/public_url"
+              target="_blank" rel="noopener noreferrer">
+              Verify credential →
+            </a>
           </article>
 
+          <!-- CyberShujaa Training -->
           <article class="credential-card">
             <div class="credential-source">CyberShujaa · Women in Cybersecurity Bootcamp</div>
             <h3>Cisco Cybersecurity Defense Analyst</h3>
@@ -1118,6 +1165,7 @@
             <span class="credential-status">Completed · Certificate pending</span>
           </article>
 
+          <!-- IBM SkillsBuild Credly Badge -->
           <article class="credential-card">
             <div class="credential-source">IBM SkillsBuild</div>
             <h3>Cybersecurity Fundamentals</h3>
@@ -1125,9 +1173,26 @@
               Foundational learning covering cybersecurity concepts,
               threats and security practices.
             </p>
+
+            <div class="credly-badge-container">
+              <div
+                data-iframe-width="150"
+                data-iframe-height="270"
+                data-share-badge-id="95260ee9-1aac-4a78-a91f-6d2f891f95b2"
+                data-share-badge-host="https://www.credly.com">
+              </div>
+            </div>
+
             <span class="credential-status">Completed</span>
+            <br>
+            <a class="credly-verify"
+              href="https://www.credly.com/badges/95260ee9-1aac-4a78-a91f-6d2f891f95b2/public_url"
+              target="_blank" rel="noopener noreferrer">
+              Verify credential →
+            </a>
           </article>
 
+          <!-- Microsoft Credly Badge -->
           <article class="credential-card">
             <div class="credential-source">Microsoft</div>
             <h3>AI Skills Fest 2026</h3>
@@ -1135,9 +1200,26 @@
               Training and learning activities focused on
               artificial intelligence skills.
             </p>
+
+            <div class="credly-badge-container">
+              <div
+                data-iframe-width="150"
+                data-iframe-height="270"
+                data-share-badge-id="c447c54d-290c-442a-814e-58d260d028f4"
+                data-share-badge-host="https://www.credly.com">
+              </div>
+            </div>
+
             <span class="credential-status">Completed</span>
+            <br>
+            <a class="credly-verify"
+              href="https://www.credly.com/badges/c447c54d-290c-442a-814e-58d260d028f4/public_url"
+              target="_blank" rel="noopener noreferrer">
+              Verify credential →
+            </a>
           </article>
 
+          <!-- IBM SkillsBuild -->
           <article class="credential-card">
             <div class="credential-source">IBM SkillsBuild</div>
             <h3>Working in a Digital World</h3>
@@ -1148,6 +1230,7 @@
             <span class="credential-status">Completed</span>
           </article>
 
+          <!-- Cisco Networking Academy -->
           <article class="credential-card">
             <div class="credential-source">Cisco Networking Academy</div>
             <h3>Digital Safety and Security Awareness</h3>
@@ -1158,6 +1241,7 @@
             <span class="credential-status">Completed</span>
           </article>
 
+          <!-- AFRALTI Certificate -->
           <article class="credential-card">
             <div class="credential-source">AFRALTI</div>
             <h3>Additional Professional Training</h3>
@@ -1242,6 +1326,14 @@
     </div>
   </footer>
 
+  <!-- Credly Badge Embed Script -->
+  <script
+    type="text/javascript"
+    async
+    src="https://cdn.credly.com/assets/utilities/embed.js">
+  </script>
+
+  <!-- Navigation Script -->
   <script>
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
