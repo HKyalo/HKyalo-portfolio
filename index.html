@@ -491,31 +491,7 @@
       margin: 8px 0;
     }
 
-    .credential-link {
-      display: inline-block;
-      color: var(--primary);
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-top: 10px;
-      border-bottom: 1px solid var(--accent);
-    }
-
-    /* Credly Badges */
-
-    .credly-badge-container {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 15px 0 5px;
-      min-height: 270px;
-      overflow: hidden;
-    }
-
-    .credly-badge-container iframe {
-      max-width: 100%;
-      border: none;
-    }
-
+    .credential-link,
     .credly-verify {
       display: inline-block;
       color: var(--primary);
@@ -525,6 +501,7 @@
       border-bottom: 1px solid var(--accent);
     }
 
+    .credential-link:hover,
     .credly-verify:hover {
       color: var(--accent);
     }
@@ -1126,7 +1103,7 @@
 
         <div class="credentials-grid">
 
-          <!-- (ISC)² Credly Badge -->
+          <!-- (ISC)² -->
           <article class="credential-card">
             <div class="credential-source">(ISC)²</div>
             <h3>Certified in Cybersecurity (CC)</h3>
@@ -1134,38 +1111,51 @@
               Foundational knowledge in information security,
               security principles, access controls and incident response.
             </p>
-
-            <div class="credly-badge-container">
-              <div
-                data-iframe-width="150"
-                data-iframe-height="270"
-                data-share-badge-id="f523ff37-d75a-4eda-b3d9-aff2ab7c4e12"
-                data-share-badge-host="https://www.credly.com">
-              </div>
-            </div>
-
             <span class="credential-status">Completed</span>
             <br>
             <a class="credly-verify"
               href="https://www.credly.com/badges/f523ff37-d75a-4eda-b3d9-aff2ab7c4e12/public_url"
               target="_blank" rel="noopener noreferrer">
-              Verify credential →
+              Verify Credential →
             </a>
           </article>
 
-          <!-- CyberShujaa Training -->
+          <!-- Cyber Shujaa -->
           <article class="credential-card">
-            <div class="credential-source">CyberShujaa · Women in Cybersecurity Bootcamp</div>
-            <h3>Cisco Cybersecurity Defense Analyst</h3>
+            <div class="credential-source">Cyber Shujaa · Cohort VII</div>
+            <h3>Women in Cybersecurity – Splunk: The Cybersecurity Landscape</h3>
             <p>
-              Completed the Women in Cybersecurity Bootcamp,
-              undertaking the Cisco Cybersecurity Defense Analyst programme.
-              Certificate issuance is pending.
+              Successfully completed the Women in Cybersecurity
+              programme under Cyber Shujaa Cohort VII, conducted by
+              USIU-Africa, Serianu Ltd and Kenya Bankers Association.
             </p>
-            <span class="credential-status">Completed · Certificate pending</span>
+            <span class="credential-status">Completed · With Distinction</span>
+            <br>
+            <a class="credential-link"
+              href="https://github.com/HKyalo/HKyalo-portfolio/blob/main/WiCs07-Cybersecurity%20Landscape%20Certificate.pdf"
+              target="_blank" rel="noopener noreferrer">
+              View Certificate →
+            </a>
           </article>
 
-          <!-- IBM SkillsBuild Credly Badge -->
+          <!-- Cisco Networking Academy -->
+          <article class="credential-card">
+            <div class="credential-source">Cisco Networking Academy</div>
+            <h3>Cybersecurity Defense Analyst Career Path</h3>
+            <p>
+              Completed the Cisco Networking Academy Cybersecurity
+              Defense Analyst Career Path.
+            </p>
+            <span class="credential-status">Completed</span>
+            <br>
+            <a class="credly-verify"
+              href="https://www.credly.com/badges/1187e45f-9e70-4cea-bacd-905f953a3500/public_url"
+              target="_blank" rel="noopener noreferrer">
+              Verify Credential →
+            </a>
+          </article>
+
+          <!-- IBM Cybersecurity Fundamentals -->
           <article class="credential-card">
             <div class="credential-source">IBM SkillsBuild</div>
             <h3>Cybersecurity Fundamentals</h3>
@@ -1173,26 +1163,16 @@
               Foundational learning covering cybersecurity concepts,
               threats and security practices.
             </p>
-
-            <div class="credly-badge-container">
-              <div
-                data-iframe-width="150"
-                data-iframe-height="270"
-                data-share-badge-id="95260ee9-1aac-4a78-a91f-6d2f891f95b2"
-                data-share-badge-host="https://www.credly.com">
-              </div>
-            </div>
-
             <span class="credential-status">Completed</span>
             <br>
             <a class="credly-verify"
               href="https://www.credly.com/badges/95260ee9-1aac-4a78-a91f-6d2f891f95b2/public_url"
               target="_blank" rel="noopener noreferrer">
-              Verify credential →
+              Verify Credential →
             </a>
           </article>
 
-          <!-- Microsoft Credly Badge -->
+          <!-- Microsoft AI Skills Fest -->
           <article class="credential-card">
             <div class="credential-source">Microsoft</div>
             <h3>AI Skills Fest 2026</h3>
@@ -1200,26 +1180,16 @@
               Training and learning activities focused on
               artificial intelligence skills.
             </p>
-
-            <div class="credly-badge-container">
-              <div
-                data-iframe-width="150"
-                data-iframe-height="270"
-                data-share-badge-id="c447c54d-290c-442a-814e-58d260d028f4"
-                data-share-badge-host="https://www.credly.com">
-              </div>
-            </div>
-
             <span class="credential-status">Completed</span>
             <br>
             <a class="credly-verify"
               href="https://www.credly.com/badges/c447c54d-290c-442a-814e-58d260d028f4/public_url"
               target="_blank" rel="noopener noreferrer">
-              Verify credential →
+              Verify Credential →
             </a>
           </article>
 
-          <!-- IBM SkillsBuild -->
+          <!-- IBM Working in a Digital World -->
           <article class="credential-card">
             <div class="credential-source">IBM SkillsBuild</div>
             <h3>Working in a Digital World</h3>
@@ -1228,9 +1198,15 @@
               knowledge and skills.
             </p>
             <span class="credential-status">Completed</span>
+            <br>
+            <a class="credly-verify"
+              href="https://www.credly.com/badges/cd3f279b-f05c-47a0-a994-99a6762425d1/public_url"
+              target="_blank" rel="noopener noreferrer">
+              Verify Credential →
+            </a>
           </article>
 
-          <!-- Cisco Networking Academy -->
+          <!-- Cisco Digital Safety and Security Awareness -->
           <article class="credential-card">
             <div class="credential-source">Cisco Networking Academy</div>
             <h3>Digital Safety and Security Awareness</h3>
@@ -1239,9 +1215,15 @@
               and responsible technology use.
             </p>
             <span class="credential-status">Completed</span>
+            <br>
+            <a class="credly-verify"
+              href="https://www.credly.com/badges/276def3e-ad1c-436c-abe3-ac302736cb01/public_url"
+              target="_blank" rel="noopener noreferrer">
+              Verify Credential →
+            </a>
           </article>
 
-          <!-- AFRALTI Certificate -->
+          <!-- AFRALTI -->
           <article class="credential-card">
             <div class="credential-source">AFRALTI</div>
             <h3>Additional Professional Training</h3>
@@ -1251,6 +1233,7 @@
               and Professional Skills.
             </p>
             <span class="credential-status">Completed</span>
+            <br>
             <a class="credential-link"
               href="AFRALTI_Certificate.pdf"
               target="_blank" rel="noopener noreferrer">
@@ -1325,13 +1308,6 @@
       <p>IT & Technology · Cybersecurity · Systems & Security</p>
     </div>
   </footer>
-
-  <!-- Credly Badge Embed Script -->
-  <script
-    type="text/javascript"
-    async
-    src="https://cdn.credly.com/assets/utilities/embed.js">
-  </script>
 
   <!-- Navigation Script -->
   <script>
